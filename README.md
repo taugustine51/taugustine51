@@ -1,4 +1,4 @@
-## Selected projects
+
 
 I build backend services in **Python** and Windows apps in **C#**. My recent work focuses on matchmaking for small gaming communities and tools for studying algorithms.
 
