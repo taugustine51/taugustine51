@@ -1,6 +1,6 @@
+I’m a **computer science major at IVC** and an **aspiring full-stack developer**. I plan to transfer to a four-year university to earn a B.S. in Computer Science.
 
-
-I build backend services in **Python** and Windows apps in **C#**. My recent work focuses on matchmaking for small gaming communities and tools for studying algorithms.
+I love learning new concepts by building projects around questions that interest me. How long is it worth waiting for a better match? Can I turn my own study notes into hints for coding problems?
 
 ### [Tenfold](https://github.com/taugustine51/tenfold) · 5v5 matchmaking
 
